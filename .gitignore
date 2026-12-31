@@ -16,6 +16,8 @@ dist-site/
 *.log
 *.Zone.Identifier
 desktop/resources/app.asar.bak
+/deezer.apkm
+/yarn.lock
 
 # Website files live on the pages branch.
 index.html
