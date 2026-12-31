@@ -8217,6 +8217,7 @@
     <public type="id" name="yes_button" id="0x7f0a08f6" />
     <public type="id" name="zero_corner_chip" id="0x7f0a08f7" />
     <public type="id" name="zoom" id="0x7f0a08f8" />
+    <public type="id" name="deejazz_home_search" id="0x7f0a08f9" />
     <public type="integer" name="abc_config_activityDefaultDur" id="0x7f0b0000" />
     <public type="integer" name="abc_config_activityShortDur" id="0x7f0b0001" />
     <public type="integer" name="action_type_filter" id="0x7f0b0002" />

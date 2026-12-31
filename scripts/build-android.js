@@ -77,7 +77,8 @@ async function buildUpdaterDex() {
     "-d", classes, generatedSource,
     path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/GenreCards.java"),
     path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/OfferLabel.java"),
-    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/ExternalSignUp.java")]);
+    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/ExternalSignUp.java"),
+    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/HomeSearch.java")]);
   async function classFiles(directory) {
     const result = [];
     for (const entry of await fs.readdir(directory, { withFileTypes: true })) {

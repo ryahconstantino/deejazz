@@ -177,3 +177,29 @@ test('Native Android Sign Up is removed and redirects to account.deezer.com/sign
   assert.ok(welcomeTitleBlock.includes('sans-serif'));
   assert.equal(welcomeTitleBlock.includes('@font/deezer_font'), false);
 });
+
+
+test("Logged-in home search matches the bottom Search tab and opens it", () => {
+  const layout = read("android/app/res/layout/item_page_title_section.xml");
+  const searchAt = layout.indexOf("@id/deejazz_home_search");
+  const bellAt = layout.indexOf("@id/inbox_button");
+  assert.ok(searchAt > 0 && bellAt > searchAt);
+  assert.match(layout, /android:id="@id\/deejazz_home_search"[^>]*app:srcCompat="@drawable\/icon_search_medium"/);
+  assert.match(layout, /app:layout_constraintEnd_toStartOf="@id\/inbox_button"/);
+  assert.match(read("android/app/res/drawable/ic_tab_search.xml"), /@drawable\/icon_search_medium/);
+  assert.match(read("android/app/res/values/public.xml"), /name="deejazz_home_search"/);
+  assert.match(read("android/app/smali/hf1.smali"), /HomeSearch;->bind\(Landroid\/view\/View;\)V/);
+  const helper = read("android/ui/src/io/github/ryahconstantino/deejazz/ui/HomeSearch.java");
+  assert.match(helper, /SEARCH_TAB_ID = 4/);
+  assert.match(helper, /setSelectedItemId/);
+  assert.match(helper, /0x7f0a00d2/);
+  assert.match(read("scripts/build-android.js"), /HomeSearch\.java/);
+});
+
+test("Page titles use system sans-serif and bottom tabs use the reference label size", () => {
+  const styles = read("android/app/res/values/styles.xml");
+  const h1 = styles.slice(styles.indexOf('<style name="h1">'), styles.indexOf('<style name="h1">') + 220);
+  assert.match(h1, /android:fontFamily">sans-serif/);
+  assert.doesNotMatch(h1, /deezer_font/);
+  assert.match(styles, /<style name="TabBar"[\s\S]*?android:textSize">12\.0sp/);
+});

@@ -308,6 +308,8 @@
 
     invoke-direct {p2, p1}, Lyq1;-><init>(Landroid/view/View;)V
 
+    invoke-static {p1}, Lio/github/ryahconstantino/deejazz/ui/HomeSearch;->bind(Landroid/view/View;)V
+
     const/4 v2, 0x2
 
     return-object p2

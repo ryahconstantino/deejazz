@@ -61,7 +61,7 @@ public final class GitHubUpdateManager {
                         if (autoChecked) return;
                         autoChecked = true;
                     }
-                    checkForUpdates(activity);
+                    checkForUpdates(activity, false);
                 }
                 @Override public void onActivityPaused(Activity activity) {
                     if (foregroundActivity == activity) foregroundActivity = null;
@@ -91,12 +91,18 @@ public final class GitHubUpdateManager {
     }
 
     public static synchronized void checkForUpdates(final Activity activity) {
+        checkForUpdates(activity, true);
+    }
+
+    private static synchronized void checkForUpdates(final Activity activity, final boolean manual) {
         final Activity target = activity != null ? activity : foregroundActivity;
         if (target == null) return;
         if (checking) {
-            showToast(target, isPortuguese()
-                ? "Já há uma verificação em andamento."
-                : "An update check is already running.");
+            if (manual) {
+                showToast(target, isPortuguese()
+                    ? "Já há uma verificação em andamento."
+                    : "An update check is already running.");
+            }
             return;
         }
         checking = true;
@@ -105,17 +111,23 @@ public final class GitHubUpdateManager {
                 try {
                     final UpdateInfo update = fetchUpdate();
                     if (update == null) {
-                        showToast(target, isPortuguese()
-                            ? "O DeeJazz já está atualizado."
-                            : "DeeJazz is already up to date.");
+                        if (manual) {
+                            showToast(target, isPortuguese()
+                                ? "O DeeJazz já está atualizado."
+                                : "DeeJazz is already up to date.");
+                        } else {
+                            Log.i(TAG, "DeeJazz is already up to date.");
+                        }
                         return;
                     }
                     askToUpdate(target, update);
                 } catch (final Throwable error) {
                     Log.w(TAG, "Manual update check skipped", error);
+                    if (manual) {
                     showToast(target, isPortuguese()
                         ? "Não foi possível verificar atualizações."
                         : "Could not check for updates.");
+                    }
                 } finally {
                     synchronized (GitHubUpdateManager.class) {
                         checking = false;

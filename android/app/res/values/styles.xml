@@ -4840,7 +4840,7 @@
         <item name="android:textColor">@color/theme_text_primary_statelist</item>
     </style>
     <style name="TabBar" parent="@style/TextAppearance.Design.Tab">
-        <item name="android:textSize">11.0dp</item>
+        <item name="android:textSize">12.0sp</item>
         <item name="textAllCaps">false</item>
     </style>
     <style name="TabBar.Active" parent="@style/TabBar">
@@ -6661,7 +6661,7 @@
     <style name="h1">
         <item name="android:textSize">32.0sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:fontFamily">@font/deezer_font</item>
+        <item name="android:fontFamily">sans-serif</item>
     </style>
     <style name="h1.Large" parent="@style/h1">
         <item name="android:textSize">60.0sp</item>

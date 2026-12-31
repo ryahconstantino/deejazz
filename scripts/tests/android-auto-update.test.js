@@ -30,3 +30,14 @@ test("Android startup includes the secured GitHub updater and system installer p
   assert.match(updater, /getPackageArchiveInfo/);
   assert.match(updater, /canRequestPackageInstalls/);
 });
+
+test("Automatic Android update checks stay silent when already up to date", () => {
+  const updater = fs.readFileSync(
+    path.join(root, "android/updater/src/io/github/ryahconstantino/deejazz/update/GitHubUpdateManager.java"), "utf8",
+  );
+  assert.match(updater, /checkForUpdates\(activity, false\);/);
+  assert.match(updater, /checkForUpdates\(activity, true\);/);
+  const silent = updater.slice(updater.indexOf("if (update == null)"));
+  assert.match(silent, /if \(manual\)/);
+  assert.match(silent, /Log\.i\(TAG, "DeeJazz is already up to date."\);/);
+});

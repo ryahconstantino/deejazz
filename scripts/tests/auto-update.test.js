@@ -133,3 +133,24 @@ test("manual checks can postpone the install until quit", async () => {
   assert.equal(update, null);
   assert.equal(armed && armed.version, "1.2.8");
 });
+
+
+test("startup update checks do not announce that DeeJazz is already up to date", () => {
+  const integration = fs.readFileSync(path.resolve(__dirname, "../apply-application-integration.js"), "utf8");
+  const start = integration.indexOf("async function checkForUpdatesAtStartup()");
+  const end = integration.indexOf('app.on("will-quit"', start);
+  const startup = integration.slice(start, end);
+  assert.ok(start >= 0 && end > start);
+  assert.doesNotMatch(startup, /notifyUpToDate/);
+  assert.doesNotMatch(startup, /already up to date/);
+});
+
+test("automatic checks stay quiet when no update is available", async () => {
+  const app = { isPackaged: true, getVersion: () => "1.2.8" };
+  const logs = [];
+  const update = await promptManualUpdate(app, {
+    confirmUpdate: () => { throw new Error("must not ask when up to date"); },
+  }, { info: (message) => logs.push(message) }, async () => release("1.2.8", "linux", "x64"));
+  assert.equal(update, null);
+  assert.deepEqual(logs, ["DeeJazz: already up to date."]);
+});
