@@ -2101,15 +2101,6 @@
 
     const/4 v4, 0x6
 
-    const v2, 0x7f0d0312
-
-    const/4 v4, 0x2
-
-    const/16 v3, 0xb5
-
-    const/4 v4, 0x3
-
-    invoke-virtual {v0, v2, v3}, Landroid/util/SparseIntArray;->put(II)V
 
     const/4 v4, 0x1
 
@@ -2157,15 +2148,6 @@
 
     const/4 v4, 0x2
 
-    const v2, 0x7f0d0317
-
-    const/4 v4, 0x4
-
-    const/16 v3, 0xba
-
-    const/4 v4, 0x4
-
-    invoke-virtual {v0, v2, v3}, Landroid/util/SparseIntArray;->put(II)V
 
     const/4 v4, 0x6
 
@@ -11991,54 +11973,9 @@
     throw p1
 
     :pswitch_c
-    const/4 v0, 0x5
+    const/4 p1, 0x0
 
-    const-string p3, "enemorgoyrmt_lmun_sugfgnist0edtid_el_saar/"
-
-    const-string p3, "layout/unlogged_fragment_msisdn_register_0"
-
-    const/4 v0, 0x2
-
-    invoke-virtual {p3, p4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p3
-
-    const/4 v0, 0x2
-
-    if-eqz p3, :cond_d
-
-    new-instance p3, Lv1g;
-
-    const/4 v0, 0x6
-
-    invoke-direct {p3, p1, p2}, Lv1g;-><init>(Lsc;Landroid/view/View;)V
-
-    const/4 v0, 0x0
-
-    return-object p3
-
-    :cond_d
-    const/4 v0, 0x7
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const/4 v0, 0x7
-
-    const-string p2, "egtRoiilgrT_emneeussnvdogiorg.a  e_v nie df disr:merhtlei gf da_tanc"
-
-    const-string p2, "The tag for unlogged_fragment_msisdn_register is invalid. Received: "
-
-    invoke-static {p2, p4}, Loy;->v0(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p2
-
-    const/4 v0, 0x0
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    const/4 v0, 0x3
-
-    throw p1
+    return-object p1
 
     :pswitch_d
     const/4 v0, 0x2
@@ -12253,58 +12190,9 @@
     throw p1
 
     :pswitch_11
-    const/4 v0, 0x2
+    const/4 p1, 0x0
 
-    const-string p3, "nerronugt_gglduelf0egaymtle/i__uatmsroeai"
-
-    const-string p3, "layout/unlogged_fragment_email_register_0"
-
-    const/4 v0, 0x2
-
-    invoke-virtual {p3, p4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p3
-
-    const/4 v0, 0x3
-
-    if-eqz p3, :cond_12
-
-    const/4 v0, 0x7
-
-    new-instance p3, Ll1g;
-
-    const/4 v0, 0x2
-
-    invoke-direct {p3, p1, p2}, Ll1g;-><init>(Lsc;Landroid/view/View;)V
-
-    const/4 v0, 0x3
-
-    return-object p3
-
-    :cond_12
-    const/4 v0, 0x2
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const/4 v0, 0x1
-
-    const-string p2, "_liitr pdaoeedrcg_ raiemtivlntgis .sfnneevagof ee:Rmglea u_ erhiTg "
-
-    const-string p2, "The tag for unlogged_fragment_email_register is invalid. Received: "
-
-    const/4 v0, 0x4
-
-    invoke-static {p2, p4}, Loy;->v0(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p2
-
-    const/4 v0, 0x1
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    const/4 v0, 0x2
-
-    throw p1
+    return-object p1
 
     :pswitch_12
     const/4 v0, 0x1

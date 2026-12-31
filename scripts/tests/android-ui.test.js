@@ -137,3 +137,43 @@ test('Genre preview has no See more and notification icon is DeeJazz monochrome'
   assert.match(notif, /android:tint="#ffffff"/);
   assert.doesNotMatch(notif, /23\.8151/);
 });
+
+test('Native Android Sign Up is removed and redirects to account.deezer.com/signup', () => {
+  const androidDir = path.resolve(__dirname, '../../android');
+  const appDir = path.join(androidDir, 'app');
+  const externalSignUp = fs.readFileSync(
+    path.join(androidDir, 'ui/src/io/github/ryahconstantino/deejazz/ui/ExternalSignUp.java'),
+    'utf8',
+  );
+  assert.ok(externalSignUp.includes('https://account.deezer.com/signup/'));
+  assert.ok(externalSignUp.includes('Intent.ACTION_VIEW'));
+
+  for (const removed of [
+    'res/layout/unlogged_fragment_email_register.xml',
+    'res/layout/unlogged_fragment_msisdn_register.xml',
+    'res/layout/fragment_login_container_signup.xml',
+    'res/layout/fragment_login_content_signup_email.xml',
+    'smali_classes6/fna.smali',
+    'smali_classes6/zaa.smali',
+    'smali_classes6/yba.smali',
+  ]) {
+    assert.equal(fs.existsSync(path.join(appDir, removed)), false, removed + ' should be removed');
+  }
+
+  for (const file of ['smali_classes6/kna.smali', 'smali_classes6/hna.smali', 'smali_classes6/x9a.smali']) {
+    const smali = fs.readFileSync(path.join(appDir, file), 'utf8');
+    assert.ok(smali.includes('Lio/github/ryahconstantino/deejazz/ui/ExternalSignUp;->open(Landroid/content/Context;)Z'));
+    assert.doesNotMatch(smali, /L(zaa|yba|fna);/);
+  }
+
+  const welcome = fs.readFileSync(path.join(appDir, 'res/layout/unlogged_fragment_welcome.xml'), 'utf8');
+  assert.ok(welcome.indexOf('@id/welcome_log_in_btn') < welcome.indexOf('@id/welcome_sign_up_btn'));
+  assert.ok(welcome.includes('id="@id/partner_login_banner"'));
+  assert.ok(welcome.includes('android:visibility="gone"'));
+
+  const styles = fs.readFileSync(path.join(appDir, 'res/values/styles.xml'), 'utf8');
+  const start = styles.indexOf('name="WelcomePage.Title"');
+  const welcomeTitleBlock = styles.slice(start, start + 320);
+  assert.ok(welcomeTitleBlock.includes('sans-serif'));
+  assert.equal(welcomeTitleBlock.includes('@font/deezer_font'), false);
+});

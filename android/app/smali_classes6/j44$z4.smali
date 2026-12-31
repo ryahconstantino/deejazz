@@ -459,17 +459,7 @@
 
     iput-object v2, v0, Lj44$z4;->c:Lslg;
 
-    new-instance v2, Lz54;
 
-    invoke-direct {v2, v0}, Lz54;-><init>(Lj44$z4;)V
-
-    iput-object v2, v0, Lj44$z4;->d:Lslg;
-
-    new-instance v2, La64;
-
-    invoke-direct {v2, v0}, La64;-><init>(Lj44$z4;)V
-
-    iput-object v2, v0, Lj44$z4;->e:Lslg;
 
     new-instance v2, Lb64;
 
@@ -921,7 +911,7 @@
 
     const/4 v3, 0x7
 
-    const/16 v0, 0x3b
+    const/16 v0, 0x39
 
     const/4 v3, 0x2
 
@@ -1833,29 +1823,7 @@
 
     const/4 v3, 0x0
 
-    const-class v1, Lzaa;
 
-    const-class v1, Lzaa;
-
-    const/4 v3, 0x0
-
-    iget-object v2, p0, Lj44$z4;->d:Lslg;
-
-    const/4 v3, 0x4
-
-    invoke-virtual {v0, v1, v2}, Ldse$a;->b(Ljava/lang/Object;Ljava/lang/Object;)Ldse$a;
-
-    const/4 v3, 0x7
-
-    const-class v1, Lyba;
-
-    const/4 v3, 0x0
-
-    iget-object v2, p0, Lj44$z4;->e:Lslg;
-
-    const/4 v3, 0x5
-
-    invoke-virtual {v0, v1, v2}, Ldse$a;->b(Ljava/lang/Object;Ljava/lang/Object;)Ldse$a;
 
     const/4 v3, 0x0
 

@@ -288,17 +288,11 @@
     goto :goto_2
 
     :sswitch_0
-    const/4 v2, 0x2
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    new-instance p1, Lfna;
+    move-result-object p1
 
-    const/4 v2, 0x2
-
-    invoke-direct {p1, p0}, Lfna;-><init>(Lkna;)V
-
-    const/4 v2, 0x2
-
-    invoke-virtual {p0, p1}, Lkna;->E0(Ltag;)V
+    invoke-static {p1}, Lio/github/ryahconstantino/deejazz/ui/ExternalSignUp;->open(Landroid/content/Context;)Z
 
     const/4 v2, 0x0
 

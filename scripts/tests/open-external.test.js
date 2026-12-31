@@ -74,6 +74,7 @@ test("child environments do not leak Electron or Chromium variables", () => {
     GDK_BACKEND: "x11",
     ELECTRON_RUN_AS_NODE: "1",
     ELECTRON_NO_ASAR: "1",
+    CHROME_DESKTOP: "deejazz.desktop",
     PATH: "/usr/bin",
   });
   assert.equal(cleaned.GDK_BACKEND, undefined);

@@ -5674,22 +5674,25 @@
         <item name="navBarTextColor">@android:color/black</item>
     </style>
     <style name="WelcomePage" />
-    <style name="WelcomePage.ButtonLogIn" parent="@style/WelcomePage">
+    <style name="WelcomePage.ButtonLogIn" parent="@style/ButtonRoundWhite">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/scaled_14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="layout_constraintWidth_max">@dimen/welcome_buttons_max_width</item>
+    </style>
+    <style name="WelcomePage.ButtonSignUp" parent="@style/WelcomePage">
+        <item name="android:fontFamily">sans-serif</item>
         <item name="android:textSize">@dimen/scaled_14sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/palette_white</item>
-        <item name="android:textAllCaps">true</item>
-        <item name="layout_constraintWidth_max">@dimen/welcome_buttons_max_width</item>
-    </style>
-    <style name="WelcomePage.ButtonSignUp" parent="@style/ButtonRoundWhite">
-        <item name="android:textSize">@dimen/scaled_14sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textAllCaps">true</item>
+        <item name="android:textAllCaps">false</item>
         <item name="layout_constraintWidth_max">@dimen/welcome_buttons_max_width</item>
     </style>
     <style name="WelcomePage.Title" parent="@style/UnloggedPage.Title">
         <item name="android:textColor">@color/palette_white</item>
-        <item name="android:fontFamily">@font/deezer_font</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="layout_constraintWidth_max">@dimen/welcome_constraint_width_title</item>
     </style>
     <style name="Widget.AppCompat.ActionBar" parent="@style/Base.Widget.AppCompat.ActionBar" />

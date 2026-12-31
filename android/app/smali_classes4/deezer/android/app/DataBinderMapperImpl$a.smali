@@ -2263,37 +2263,21 @@
 
     const/4 v10, 0x1
 
-    const v3, 0x7f0d0312
-
-    const/4 v10, 0x2
-
-    const-string v4, "ei_moy_eaereouetmgm_lf/nti_larggatldgun0s"
-
-    const-string v4, "layout/unlogged_fragment_email_register_0"
-
-    const/4 v10, 0x0
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v0
+    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const v5, 0x7f0d0313
-
-    const/4 v10, 0x4
-
-    const-string v6, "0euloun_ntidinlgygtsea_e_lsgaoro/g_aimmm"
-
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v5
     const-string v6, "layout/unlogged_fragment_missing_email_0"
-
-    const/4 v10, 0x0
+    invoke-virtual {v1, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const v7, 0x7f0d0314
-
-    const/4 v10, 0x3
-
-    const-string v8, "luentbotc_gdmgmstenl_nleui0yanr_nrfaroearse_o_eigsee_rgs_gd/m_tfiaesnstn"
-
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v7
     const-string v8, "layout/unlogged_fragment_missing_email_register_needs_consent_transfer_0"
-
-    const/4 v10, 0x0
-
-    invoke-static/range {v0 .. v8}, Loy;->u1(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-virtual {v1, v8, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const/4 v10, 0x5
 
@@ -2317,27 +2301,19 @@
 
     const/4 v10, 0x1
 
-    const v5, 0x7f0d0317
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v0
+    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v10, 0x6
-
-    const-string v6, "_idasrgnqeigeyrfonun0_gesdll/_t_mrotgtesam"
-
-    const-string v6, "layout/unlogged_fragment_msisdn_register_0"
-
-    const/4 v10, 0x3
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v3
+    invoke-virtual {v1, v4, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const v7, 0x7f0d0318
-
-    const/4 v10, 0x4
-
-    const-string v8, "mtslctmngea_glw_gouauo_neey/e0rfdo"
-
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v7
     const-string v8, "layout/unlogged_fragment_welcome_0"
-
-    const/4 v10, 0x5
-
-    invoke-static/range {v0 .. v8}, Loy;->u1(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-virtual {v1, v8, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const/4 v10, 0x4
 

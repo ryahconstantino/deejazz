@@ -115,15 +115,11 @@
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Lfna;
+    invoke-virtual {p1}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    const/4 v2, 0x7
+    move-result-object v0
 
-    invoke-direct {v0, p1}, Lfna;-><init>(Lkna;)V
-
-    const/4 v2, 0x5
-
-    invoke-virtual {p1, v0}, Lkna;->E0(Ltag;)V
+    invoke-static {v0}, Lio/github/ryahconstantino/deejazz/ui/ExternalSignUp;->open(Landroid/content/Context;)Z
 
     :cond_1
     :goto_0

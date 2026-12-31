@@ -726,7 +726,6 @@
 
 .field public static final fragment_login_container_signin:I = 0x7f0d0168
 
-.field public static final fragment_login_container_signup:I = 0x7f0d0169
 
 .field public static final fragment_login_content_entry_age_gender:I = 0x7f0d016a
 
@@ -736,7 +735,6 @@
 
 .field public static final fragment_login_content_signin_email:I = 0x7f0d016d
 
-.field public static final fragment_login_content_signup_email:I = 0x7f0d016e
 
 .field public static final fragment_login_footer_msisdn_second_step:I = 0x7f0d016f
 
@@ -1576,7 +1574,6 @@
 
 .field public static final unlogged_fragment_email_login:I = 0x7f0d0311
 
-.field public static final unlogged_fragment_email_register:I = 0x7f0d0312
 
 .field public static final unlogged_fragment_missing_email:I = 0x7f0d0313
 
@@ -1586,7 +1583,6 @@
 
 .field public static final unlogged_fragment_msisdn_login:I = 0x7f0d0316
 
-.field public static final unlogged_fragment_msisdn_register:I = 0x7f0d0317
 
 .field public static final unlogged_fragment_welcome:I = 0x7f0d0318
 

@@ -232,51 +232,11 @@
 .end method
 
 .method public d(ZZ)V
-    .locals 3
+    .locals 1
 
-    const/4 v2, 0x0
+    sget-object v0, Ldeezer/android/app/DZMidlet;->A:Ldeezer/android/app/DZMidlet;
 
-    sget-object v0, Lzaa;->k:Ljava/lang/String;
-
-    const/4 v2, 0x4
-
-    new-instance v0, Landroid/os/Bundle;
-
-    const/4 v2, 0x3
-
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
-
-    const/4 v2, 0x2
-
-    const-string v1, "ntsmnfrierebtdsa_ltuaren_reotad_cegn"
-
-    const-string v1, "bundle_register_consent_tranfer_data"
-
-    const/4 v2, 0x5
-
-    invoke-virtual {v0, v1, p2}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
-
-    const/4 v2, 0x0
-
-    new-instance p2, Lzaa;
-
-    const/4 v2, 0x3
-
-    invoke-direct {p2}, Lzaa;-><init>()V
-
-    const/4 v2, 0x2
-
-    invoke-virtual {p2, v0}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
-
-    const/4 v2, 0x3
-
-    sget-object v0, Lzaa;->k:Ljava/lang/String;
-
-    const/4 v2, 0x7
-
-    invoke-virtual {p0, p2, v0, p1}, Lx9a;->j(Landroidx/fragment/app/Fragment;Ljava/lang/String;Z)V
-
-    const/4 v2, 0x2
+    invoke-static {v0}, Lio/github/ryahconstantino/deejazz/ui/ExternalSignUp;->open(Landroid/content/Context;)Z
 
     return-void
 .end method
@@ -442,41 +402,11 @@
 .end method
 
 .method public g(Z)V
-    .locals 3
+    .locals 1
 
-    const/4 v2, 0x2
+    sget-object v0, Ldeezer/android/app/DZMidlet;->A:Ldeezer/android/app/DZMidlet;
 
-    sget-object v0, Lyba;->g:Ljava/lang/String;
-
-    const/4 v2, 0x7
-
-    new-instance v0, Landroid/os/Bundle;
-
-    const/4 v2, 0x4
-
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
-
-    const/4 v2, 0x6
-
-    new-instance v1, Lyba;
-
-    const/4 v2, 0x5
-
-    invoke-direct {v1}, Lyba;-><init>()V
-
-    const/4 v2, 0x7
-
-    invoke-virtual {v1, v0}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
-
-    const/4 v2, 0x1
-
-    sget-object v0, Lyba;->g:Ljava/lang/String;
-
-    const/4 v2, 0x5
-
-    invoke-virtual {p0, v1, v0, p1}, Lx9a;->j(Landroidx/fragment/app/Fragment;Ljava/lang/String;Z)V
-
-    const/4 v2, 0x2
+    invoke-static {v0}, Lio/github/ryahconstantino/deejazz/ui/ExternalSignUp;->open(Landroid/content/Context;)Z
 
     return-void
 .end method

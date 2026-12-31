@@ -8675,12 +8675,10 @@
     <public type="layout" name="fragment_lego_home_search" id="0x7f0d0166" />
     <public type="layout" name="fragment_lego_search" id="0x7f0d0167" />
     <public type="layout" name="fragment_login_container_signin" id="0x7f0d0168" />
-    <public type="layout" name="fragment_login_container_signup" id="0x7f0d0169" />
     <public type="layout" name="fragment_login_content_entry_age_gender" id="0x7f0d016a" />
     <public type="layout" name="fragment_login_content_msisdn_first_step" id="0x7f0d016b" />
     <public type="layout" name="fragment_login_content_msisdn_second_step" id="0x7f0d016c" />
     <public type="layout" name="fragment_login_content_signin_email" id="0x7f0d016d" />
-    <public type="layout" name="fragment_login_content_signup_email" id="0x7f0d016e" />
     <public type="layout" name="fragment_login_footer_msisdn_second_step" id="0x7f0d016f" />
     <public type="layout" name="fragment_menu_audio_output" id="0x7f0d0170" />
     <public type="layout" name="fragment_menu_change_mood" id="0x7f0d0171" />
@@ -9100,12 +9098,10 @@
     <public type="layout" name="unlogged_activation_msisdn_code_view" id="0x7f0d030f" />
     <public type="layout" name="unlogged_email_password_view" id="0x7f0d0310" />
     <public type="layout" name="unlogged_fragment_email_login" id="0x7f0d0311" />
-    <public type="layout" name="unlogged_fragment_email_register" id="0x7f0d0312" />
     <public type="layout" name="unlogged_fragment_missing_email" id="0x7f0d0313" />
     <public type="layout" name="unlogged_fragment_missing_email_register_needs_consent_transfer" id="0x7f0d0314" />
     <public type="layout" name="unlogged_fragment_msisdn_activation" id="0x7f0d0315" />
     <public type="layout" name="unlogged_fragment_msisdn_login" id="0x7f0d0316" />
-    <public type="layout" name="unlogged_fragment_msisdn_register" id="0x7f0d0317" />
     <public type="layout" name="unlogged_fragment_welcome" id="0x7f0d0318" />
     <public type="layout" name="unlogged_home_activity" id="0x7f0d0319" />
     <public type="layout" name="unlogged_msisdn_code_view" id="0x7f0d031a" />

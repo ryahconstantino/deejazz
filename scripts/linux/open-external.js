@@ -136,6 +136,7 @@ function sanitizedEnvironment(environment = process.env) {
   delete result.ELECTRON_RUN_AS_NODE;
   delete result.ELECTRON_NO_ATTACH_CONSOLE;
   delete result.ELECTRON_NO_ASAR;
+  delete result.CHROME_DESKTOP;
   if (!TRUE_VALUES.test(String(environment.DZ_KEEP_GDK_BACKEND || ""))) {
     delete result.GDK_BACKEND;
   }

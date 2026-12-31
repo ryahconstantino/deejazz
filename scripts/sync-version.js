@@ -2,7 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { projectRoot, version } = require("./build-environment");
+const { environmentPath, projectRoot, version } = require("./build-environment");
 
 function updateJson(relativePath, update) {
   const filePath = path.join(projectRoot, relativePath);
@@ -10,6 +10,16 @@ function updateJson(relativePath, update) {
   update(data);
   fs.writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`);
 }
+
+function updateBuildEnvironment(filePath) {
+  const source = fs.readFileSync(filePath, "utf8");
+  const updated = /^DEEJAZZ_VERSION=.*$/m.test(source)
+    ? source.replace(/^DEEJAZZ_VERSION=.*$/m, `DEEJAZZ_VERSION=${version}`)
+    : `${source.trimEnd()}\nDEEJAZZ_VERSION=${version}\n`;
+  fs.writeFileSync(filePath, updated);
+}
+
+updateBuildEnvironment(environmentPath);
 
 updateJson("package.json", (packageMetadata) => {
   packageMetadata.version = version;

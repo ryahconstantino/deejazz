@@ -76,7 +76,8 @@ async function buildUpdaterDex() {
   run(javac, ["-source", "8", "-target", "8", "-classpath", `${stub}${path.delimiter}${jsonStub}`,
     "-d", classes, generatedSource,
     path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/GenreCards.java"),
-    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/OfferLabel.java")]);
+    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/OfferLabel.java"),
+    path.join(root, "android/ui/src/io/github/ryahconstantino/deejazz/ui/ExternalSignUp.java")]);
   async function classFiles(directory) {
     const result = [];
     for (const entry of await fs.readdir(directory, { withFileTypes: true })) {
@@ -134,6 +135,7 @@ async function main() {
         'android:usesCleartextTraffic="true"',
       ));
     }
+    await fs.rm(path.join(root, "android/app/build"), { recursive: true, force: true });
     run(java, ["-Xmx3g", "-jar", jar, "build", "android/app", "--force", "--jobs", "4", "--output", unsigned]);
   } finally {
     await fs.writeFile(apktoolConfiguration, originalApktoolConfiguration);
